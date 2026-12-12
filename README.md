@@ -24,17 +24,16 @@
 
 - Someday I'd love to be on the other side of the classroom. Teaching is the dream I keep coming back to, and every time I help a classmate debug their code, I get a little closer to it
 - Hoping to study abroad and see how tech is taught (and built) in other parts of the world
-- Pink is not just a color, it's a lifestyle
 
 ## 📊 GitHub stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dudaferrari&show_icons=true&hide_border=true&bg_color=FFF1F7&title_color=EC4899&icon_color=F472B6&text_color=6B2147&ring_color=EC4899" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dudaferrari&layout=compact&hide_border=true&bg_color=FFF1F7&title_color=EC4899&text_color=6B2147" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dudaferrari&show_icons=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dudaferrari&layout=compact" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=dudaferrari&hide_border=true&background=FFF1F7&ring=EC4899&fire=F472B6&currStreakLabel=EC4899&sideLabels=6B2147&currStreakNum=6B2147&sideNums=6B2147&dates=9D4D72" />
+  <img src="https://streak-stats.demolab.com?user=dudaferrari" />
 </div>
 
 ## 💌 Let's connect
